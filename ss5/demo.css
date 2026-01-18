@@ -1,0 +1,30 @@
+/*Css external::
+1.tại thư mục gốc của dự án , tạo 1 file có định dạnh mở rộng .css
+2.trong file html , tại thẻ head ,sdung link để liên kết 2 file với nhau*/
+    .box{
+        background-color: red;
+        color: white;
+    }
+    .heading-3{
+        color:blueviolet    
+    }
+    .button{
+        height: 40px;
+        min-width: 80px;
+        background-color: rgb(209, 22, 103);
+        color: white;
+        border-radius: 80px;
+       }
+    .button:hover{
+        background-color: rgb(17, 145, 180);
+        color: black;
+         
+       cursor: pointer;}
+       
+       }
+       .button.focus{
+        background-color: rgb(255, 255, 255);
+        color: rgb(0, 0, 0);
+       }.button:active{
+        background-color: rgb(103, 28, 116);
+        color: rgb(203, 35, 35);

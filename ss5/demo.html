@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./demo.css" />
+    <!--internal css:trong  thẻ <head>, sử dụng thẻ cặp thẻ <style> để định nghĩa các thuộc tính trong thẻ-->
+    <style>
+      * {
+        /*apply dành cho tất cả các thẻ có trong trang web. thường dùng để reset css*/
+        font-family: sans-serif;
+      }
+      h1 {
+        background-color: rgb(235, 111, 175);
+      }
+      #heading-1 {
+        /*dùng dấu # để chọn id*/
+        color: blue;
+        text-decoration: underline;
+      }
+      h2 {
+        color: brown;
+      }
+      .font-thin {
+        font-weight: 100;
+      }
+      .size-24 {
+        font-size: 24px;
+      }
+    </style>
+  </head>
+  <body>
+    <!--inline css :trong thẻ mở của 1 thẻ html, sử dụng thuộc tính style cho các thẻ-->
+    <h1 style="color: rgb(111, 175, 235); font-size: 30px">Hello World</h1>
+    <h1 id="heading">đây là tiêu đề 1</h1>
+    <h2 class="heading-2 font-thin size-24">đây là thẻ tiêu đề 2</h2>
+
+    <h3 class="size-24">đây là thẻ tiêu đề 3</h3>
+
+    <div class="box">box</div>
+    <h3 class="heading-3">demo về độ ưu tiên trong css</h3>
+    <button class="button">click me</button>
+  </body>
+</html>

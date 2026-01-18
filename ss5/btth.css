@@ -1,0 +1,25 @@
+body {
+    font-family:sans-serif;
+}
+.title {
+    text-align: center;
+}
+.slogan {
+    text-align: center;
+}
+.heading {
+    color: rgb(120, 82, 155);
+    font-size: 24px;
+}
+.header {
+    text-align: center;
+    background-color: rgb(2,132,199);
+    color: white;
+
+}
+.note{
+    color:rgb(138,225,255);
+}
+.note-1{
+    color:rgb(205,66,28);
+}
